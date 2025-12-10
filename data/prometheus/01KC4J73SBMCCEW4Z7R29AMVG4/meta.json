@@ -1,0 +1,18 @@
+{
+	"ulid": "01KC4J73SBMCCEW4Z7R29AMVG4",
+	"minTime": 1764693519462,
+	"maxTime": 1764698400000,
+	"stats": {
+		"numSamples": 104806,
+		"numFloatSamples": 104806,
+		"numSeries": 945,
+		"numChunks": 1020
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01KC4J73SBMCCEW4Z7R29AMVG4"
+		]
+	},
+	"version": 1
+}
